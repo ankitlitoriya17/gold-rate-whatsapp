@@ -309,6 +309,10 @@
       "at": "2026-12-02T16:01:20.532973+00:00",
       "message_id": "3EB0E1785F628C0F87BF32",
       "status": "queued"
+    },
+    "a7acaf89430fb6a7ae1343581baeb9c4": {
+      "at": "2026-12-02T16:01:23.879623+00:00",
+      "status": "attempting"
     }
   }
 }
