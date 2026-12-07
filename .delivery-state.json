@@ -407,7 +407,8 @@
   "2026-12-07": {
     "97608692cd9bc1a100be35e9344e2bbf": {
       "at": "2026-12-07T16:01:03.803385+00:00",
-      "status": "attempting"
+      "message_id": "3EB004EFD58D20AD00E4CD",
+      "status": "queued"
     }
   }
 }
