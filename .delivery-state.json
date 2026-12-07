@@ -417,7 +417,8 @@
     },
     "f85e7b9a75781b2e0d696e4cd46b8232": {
       "at": "2026-12-07T16:01:12.315523+00:00",
-      "status": "attempting"
+      "message_id": "3EB0C14BA25388979E82AE",
+      "status": "queued"
     }
   }
 }
