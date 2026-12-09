@@ -441,7 +441,8 @@
   "2026-12-09": {
     "97608692cd9bc1a100be35e9344e2bbf": {
       "at": "2026-12-09T16:01:07.082683+00:00",
-      "status": "attempting"
+      "message_id": "3EB0BEA6C0CD4850B14BD5",
+      "status": "queued"
     }
   }
 }
