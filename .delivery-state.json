@@ -531,7 +531,8 @@
     },
     "f85e7b9a75781b2e0d696e4cd46b8232": {
       "at": "2026-12-16T16:01:18.383535+00:00",
-      "status": "attempting"
+      "message_id": "3EB0532E7CD4E577F41FAD",
+      "status": "queued"
     }
   }
 }
