@@ -570,6 +570,10 @@
       "at": "2026-12-21T16:00:57.199916+00:00",
       "message_id": "3EB0987CE48C5FE986371D",
       "status": "queued"
+    },
+    "a7acaf89430fb6a7ae1343581baeb9c4": {
+      "at": "2026-12-21T16:01:01.682587+00:00",
+      "status": "attempting"
     }
   }
 }
