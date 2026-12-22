@@ -573,7 +573,8 @@
   "2026-12-22": {
     "97608692cd9bc1a100be35e9344e2bbf": {
       "at": "2026-12-22T16:01:03.535933+00:00",
-      "status": "attempting"
+      "message_id": "3EB0DF16707D45995D7C1B",
+      "status": "queued"
     }
   }
 }
