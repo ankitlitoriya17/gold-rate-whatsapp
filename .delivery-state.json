@@ -603,7 +603,8 @@
     },
     "a7acaf89430fb6a7ae1343581baeb9c4": {
       "at": "2026-12-27T16:00:57.088804+00:00",
-      "status": "attempting"
+      "message_id": "3EB0DA739F56FEBB68BBD0",
+      "status": "queued"
     }
   }
 }
