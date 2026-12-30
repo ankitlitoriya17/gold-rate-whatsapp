@@ -617,7 +617,8 @@
   "2026-12-30": {
     "97608692cd9bc1a100be35e9344e2bbf": {
       "at": "2026-12-30T16:00:59.724497+00:00",
-      "status": "attempting"
+      "message_id": "3EB0598BE0CEB3F36D10B7",
+      "status": "queued"
     }
   }
 }
